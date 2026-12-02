@@ -8,6 +8,7 @@ workers_dev = false
 # Create with: wrangler kv namespace create REGISTRY
 [[kv_namespaces]]
 binding = "REGISTRY"
+id = "35660a54e89d4884b57dfdb65be09e52"
 [build]
 command = "cargo install -q \"worker-build@^0.7\" && worker-build --release"
 
